@@ -7,84 +7,129 @@
 <meta name="description" content="Фитнес-тренер в Бишкеке. Похудел с 85 до 67 кг, 12% жира. Персональные тренировки, программы и питание.">
 <meta property="og:title" content="Соломон Исакбаев, фитнес-тренер">
 <meta property="og:description" content="Похудел с 85 до 67 кг. Персональные тренировки в Бишкеке.">
-<meta property="og:image" content="after.jpg">
+<meta property="og:image" content="https://solomonkun-hub.github.io/trener/s_after.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0f1317;--card:#171d23;--ink:#f3f5f7;--mut:#9aa6b2;--acc:#ff5a36}
+:root{--bg:#0f1317;--card:#171d23;--ink:#f3f5f7;--mut:#9aa6b2;--acc:#ff5a36;--wa:#25d366;--tg:#2aabee}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
-main{max-width:1100px;margin:0 auto;padding:28px 16px 48px}
-.hero{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:center;margin-bottom:28px}
-.hero img{width:120px;height:120px;border-radius:50%;object-fit:cover;object-position:center 20%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;padding-bottom:76px}
+main{max-width:1100px;margin:0 auto;padding:24px 16px 32px}
+.hero{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center;margin-bottom:22px}
+.hero img{width:110px;height:110px;border-radius:50%;object-fit:cover;object-position:center 20%;border:3px solid var(--acc)}
 h1{font:700 clamp(30px,6vw,52px)/1.05 Outfit,sans-serif;margin:0 0 6px}
 .sub{color:var(--mut);margin:0;font-size:17px}
-.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
-.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:10px;font-weight:600;text-decoration:none;color:#fff;background:var(--acc)}
-.btn.alt{background:#25d366;color:#0b1a10}
-.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
-figure{margin:0;background:var(--card);border-radius:14px;overflow:hidden}
-figure img{display:block;width:100%;height:clamp(320px,62vh,620px);object-fit:cover;object-position:center top}
-figcaption{padding:12px 14px}
-.tag{font:700 20px/1.2 Outfit,sans-serif}.tag span{color:var(--mut);font-weight:500}
-.now .tag{color:var(--acc)}.mut{color:var(--mut)}
-.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:24px 0}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 18px;border-radius:12px;font-weight:600;text-decoration:none;color:#fff}
+.btn svg{width:22px;height:22px;fill:currentColor;flex:none}
+.tg{background:var(--tg)}.wa{background:var(--wa);color:#07210f}
+.top .btns{margin-top:14px}
+.wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center}
+.ba{position:relative;aspect-ratio:3/4;border-radius:16px;overflow:hidden;background:#000;touch-action:pan-y;user-select:none;max-height:78vh;margin:0 auto;width:100%}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.ba .aft{clip-path:inset(0 0 0 var(--p,50%))}
+.line{position:absolute;top:0;bottom:0;left:var(--p,50%);width:3px;margin-left:-1.5px;background:#fff;pointer-events:none}
+.knob{position:absolute;top:50%;left:var(--p,50%);width:48px;height:48px;margin:-24px 0 0 -24px;border-radius:50%;background:#fff;color:#111;display:grid;place-items:center;font:700 18px Outfit,sans-serif;box-shadow:0 4px 18px #0008;pointer-events:none}
+.lab{position:absolute;bottom:12px;padding:6px 10px;border-radius:8px;background:#000a;font:700 15px/1.2 Outfit,sans-serif;pointer-events:none}
+.lab.l{left:12px}.lab.r{right:12px;color:var(--acc)}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.hint{color:var(--mut);font-size:14px;text-align:center;margin:8px 0 0}
+.nums{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
 .num{background:var(--card);border-radius:14px;padding:16px}
 .num b{display:block;font:700 clamp(28px,5vw,42px)/1 Outfit,sans-serif;color:var(--acc)}
 .num small{color:var(--mut);font-size:14px}
-h2{font:700 26px/1.15 Outfit,sans-serif;margin:32px 0 12px}
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:16px;align-items:center}
-.two img{width:100%;border-radius:14px;display:block;max-height:520px;object-fit:cover;object-position:top}
+h2{font:700 26px/1.15 Outfit,sans-serif;margin:36px 0 12px}
 ul{padding-left:20px;margin:0}li{margin:6px 0}p{max-width:68ch}
-.contact{background:var(--card);border-radius:14px;padding:20px;margin-top:32px}
-.contact p{margin:0 0 4px}
+.contact{background:var(--card);border-radius:16px;padding:20px;margin-top:36px}
+.contact p{margin:0 0 14px;color:var(--mut)}
+.bar{position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:#0f1317ee;border-top:1px solid #ffffff14;display:flex;gap:10px;justify-content:center;backdrop-filter:blur(8px)}
+.bar .btn{flex:1;max-width:260px;justify-content:center}
 a{color:var(--acc)}
-@media(max-width:600px){.two{grid-template-columns:1fr}figure img{height:300px}.tag{font-size:17px}.hero img{width:88px;height:88px}}
+@media(max-width:760px){.wrap{grid-template-columns:1fr}.hero img{width:84px;height:84px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 <main>
-<section class="hero">
+<section class="hero top">
   <img src="me.jpg" alt="Соломон Исакбаев">
   <div>
     <h1>Соломон Исакбаев</h1>
     <p class="sub">Фитнес-тренер, Бишкек. В фитнесе больше 5 лет, работал в фитнес-клубах Москвы.</p>
-    <div class="btns">
-      <a class="btn" href="https://t.me/SolomonKun">Написать в Telegram</a>
-    </div>
   </div>
 </section>
 
-<div class="pair">
-  <figure><img src="before.jpg" alt="До: 2020 год, 85 кг"><figcaption><div class="tag">До <span>· 2020</span></div><div class="mut">85 кг, около 30% жира</div></figcaption></figure>
-  <figure class="now"><img style="object-position:center 28%" src="after.jpg" alt="После: сейчас, 67 кг, 12% жира"><figcaption><div class="tag">После <span>· сейчас</span></div><div>67 кг, 12% жира</div></figcaption></figure>
-</div>
-
-<div class="nums">
-  <div class="num"><b>−18 кг</b><small>вес: 85 → 67 кг</small></div>
-  <div class="num"><b>30% → 12%</b><small>процент жира</small></div>
-  <div class="num"><b>−17 кг</b><small>чистого жира, мышцы сохранил</small></div>
-  <div class="num"><b>5+ лет</b><small>в фитнесе</small></div>
-</div>
-
-<h2>Что я делаю для клиента</h2>
-<div class="two">
-  <img src="after2.jpg" alt="Соломон в форме">
+<div class="wrap">
   <div>
+    <div class="ba" id="ba">
+      <img src="s_before.jpg" alt="До: 2020 год, 85 кг">
+      <img class="aft" src="s_after.jpg" alt="После: сейчас, 67 кг, 12% жира">
+      <div class="line"></div><div class="knob">⇆</div>
+      <div class="lab l">До · 85 кг</div><div class="lab r">После · 67 кг</div>
+      <input id="rng" type="range" min="0" max="100" value="50" aria-label="Сравнить до и после">
+    </div>
+    <p class="hint">Двигай пальцем или мышкой</p>
+  </div>
+  <div>
+    <div class="nums">
+      <div class="num"><b>−18 кг</b><small>вес: 85 → 67 кг</small></div>
+      <div class="num"><b>30% → 12%</b><small>процент жира</small></div>
+      <div class="num"><b>−17 кг</b><small>чистого жира, мышцы сохранил</small></div>
+      <div class="num"><b>5+ лет</b><small>в фитнесе</small></div>
+    </div>
+    <h2>Что я делаю для клиента</h2>
     <ul>
       <li>Ставлю технику: присед, становая, жимы, тяги, без травм</li>
       <li>Составляю программу под цель: похудеть, набрать массу, прийти в форму</li>
       <li>Считаю калории и БЖУ, даю понятный план питания</li>
       <li>Каждую неделю смотрим прогресс: вес, замеры, фото</li>
     </ul>
-    <p>Всё это я сначала прошёл сам. Результат выше.</p>
+    <p>Всё это я сначала прошёл сам. Результат слева.</p>
   </div>
 </div>
 
 <section class="contact">
-  <h2 style="margin-top:0">Связаться</h2>
-  <p>Telegram: <a href="https://t.me/SolomonKun">@SolomonKun</a></p>
+  <h2 style="margin-top:0">Связаться со мной</h2>
+  <p>Пиши в любой мессенджер, отвечу в тот же день.</p>
+  <div class="btns">
+    <a class="btn wa" href="https://wa.me/996500527860"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>WhatsApp +996 500 52 78 60</a>
+    <a class="btn tg" href="https://t.me/SolomonKun"><svg viewBox="0 0 24 24"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.5 13.2l-4.7-1.5c-1-.3-1-1 .2-1.5L20.5 3c.9-.3 1.6.2 1.4 1.3z"/></svg>Telegram @SolomonKun</a>
+  </div>
 </section>
 </main>
+
+<nav class="bar btns">
+  <a class="btn wa" href="https://wa.me/996500527860"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>WhatsApp</a>
+  <a class="btn tg" href="https://t.me/SolomonKun"><svg viewBox="0 0 24 24"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.5 13.2l-4.7-1.5c-1-.3-1-1 .2-1.5L20.5 3c.9-.3 1.6.2 1.4 1.3z"/></svg>Telegram</a>
+</nav>
+
+<script>
+{
+  const ba = document.getElementById('ba'), rng = document.getElementById('rng');
+  const set = v => ba.style.setProperty('--p', v + '%');
+  let touched = false;
+  rng.addEventListener('input', () => { touched = true; set(rng.value); });
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!still) {
+    const keys = [[0, 100], [1400, 8], [2600, 50]];
+    let t0 = null;
+    const ease = x => x < .5 ? 2 * x * x : 1 - ((-2 * x + 2) ** 2) / 2;
+    const step = ts => {
+      if (touched) return;
+      if (t0 === null) t0 = ts;
+      const t = ts - t0;
+      let v = 50;
+      for (let i = 1; i < keys.length; i++) {
+        const [ta, va] = keys[i - 1], [tb, vb] = keys[i];
+        if (t <= tb) { v = va + (vb - va) * ease((t - ta) / (tb - ta)); break; }
+      }
+      set(v); rng.value = v;
+      if (t < keys[keys.length - 1][0]) requestAnimationFrame(step);
+    };
+    const io = new IntersectionObserver(e => { if (e[0].isIntersecting) { io.disconnect(); setTimeout(() => requestAnimationFrame(step), 400); } });
+    io.observe(ba);
+  }
+}
+</script>
 </body>
 </html>
