@@ -46,6 +46,10 @@ ul{padding-left:20px;margin:0}li{margin:6px 0}p{max-width:68ch}
 .bar{position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:#0f1317ee;border-top:1px solid #ffffff14;display:flex;gap:10px;justify-content:center;backdrop-filter:blur(8px)}
 .bar .btn{flex:1;max-width:260px;justify-content:center}
 a{color:var(--acc)}
+.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.cert{background:var(--card);border-radius:14px;overflow:hidden;text-decoration:none;color:var(--ink)}
+.cert img{display:block;width:100%;aspect-ratio:3/2;object-fit:contain;background:#fff}
+.cert span{display:block;padding:10px 14px;font-size:15px}.cert small{color:var(--mut)}
 @media(max-width:760px){.wrap{grid-template-columns:1fr}.hero img{width:84px;height:84px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
@@ -87,6 +91,15 @@ a{color:var(--acc)}
     <p>Всё это я сначала прошёл сам. Результат слева.</p>
   </div>
 </div>
+
+<section>
+  <h2>Сертификаты</h2>
+  <div class="certs">
+    <a class="cert" href="cert1.jpg" target="_blank"><img src="cert1.jpg" alt="Сертификат Академии ФББР «Персональный тренер по фитнесу»" loading="lazy"><span>Персональный тренер по фитнесу<br><small>Академия ФББР · 280 часов · 2020</small></span></a>
+    <a class="cert" href="cert2.jpg" target="_blank"><img src="cert2.jpg" alt="Сертификат Fitness Profi: первая помощь в фитнес-зале" loading="lazy"><span>Первая помощь в фитнес-зале<br><small>Fitness Profi · семинар</small></span></a>
+    <a class="cert" href="cert3.jpg" target="_blank"><img src="cert3.jpg" alt="Сертификат DYNAMICA: воркшоп Tae Bo" loading="lazy"><span>Воркшоп Tae Bo<br><small>Конвенция DYNAMICA · 2019</small></span></a>
+  </div>
+</section>
 
 <section class="contact">
   <h2 style="margin-top:0">Связаться со мной</h2>
